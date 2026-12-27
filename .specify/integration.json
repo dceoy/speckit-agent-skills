@@ -1,11 +1,31 @@
 {
-  "version": "1.4.4",
+  "version": "1.5.1",
   "integration_state_schema": 1,
-  "installed_integrations": ["claude"],
+  "installed_integrations": ["claude", "codex", "agy", "cursor-agent", "copilot", "opencode"],
   "integration_settings": {
     "claude": {
       "script": "sh",
       "invoke_separator": "-"
+    },
+    "codex": {
+      "script": "sh",
+      "invoke_separator": "-"
+    },
+    "agy": {
+      "script": "sh",
+      "invoke_separator": "-"
+    },
+    "cursor-agent": {
+      "script": "sh",
+      "invoke_separator": "-"
+    },
+    "copilot": {
+      "script": "sh",
+      "invoke_separator": "."
+    },
+    "opencode": {
+      "script": "sh",
+      "invoke_separator": "."
     }
   },
   "integration": "claude",
