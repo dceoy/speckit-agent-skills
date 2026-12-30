@@ -9,7 +9,7 @@ workflows:
         - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
         - 'actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         - 'astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951'
-        - 'peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03'
+        - 'peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77'
 dependencies:
     'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
         ref: 'v7.0.1'
@@ -26,8 +26,8 @@ dependencies:
         commit: 'sha1-36300bab3f61b84e19f32b6bd26b7897f3c7e951'
         owner_id: 115962839
         repo_id: 846733598
-    'peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03':
-        ref: 'v8.1.4'
-        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
+    'peter-evans/create-pull-request@e5b5aa8e18f676760a46ca8f5678522165749f77':
+        ref: 'v8.1.5'
+        commit: 'sha1-e5b5aa8e18f676760a46ca8f5678522165749f77'
         owner_id: 18365890
         repo_id: 197176365
